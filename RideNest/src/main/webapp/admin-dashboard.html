@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — RideNest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Ride<span>Nest</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Storefront</a></li>
+        <li><a href="admin-dashboard.html" class="active">Dashboard</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-zone">
+        <button type="button" class="btn btn-outline btn-sm" id="logout-btn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <button type="button" class="active" data-admin-tab="overview">Overview</button>
+      <button type="button" data-admin-tab="vehicles">Vehicles</button>
+      <button type="button" data-admin-tab="bookings">Bookings</button>
+      <button type="button" data-admin-tab="customers">Customers</button>
+      <button type="button" data-admin-tab="payments">Payments</button>
+    </aside>
+
+    <main class="admin-main">
+      <div id="admin-alert" class="alert hidden"></div>
+      <div id="admin-section-view">
+        <p style="color:#64748b;">Loading admin dashboard...</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

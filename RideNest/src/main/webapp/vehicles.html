@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Vehicles — RideNest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Ride<span>Nest</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vehicles.html" class="active">Vehicles</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+        <li><a href="my-bookings.html">My Bookings</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-zone">
+        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h1>Available Fleet</h1>
+          <p>Search by vehicle name, filter by fuel, transmission, or budget, and check date availability.</p>
+        </div>
+      </div>
+
+      <form id="vehicle-filter-form" class="filter-bar">
+        <div class="field">
+          <label for="filter-search">Search Name or Brand</label>
+          <input id="filter-search" type="text" placeholder="Creta, Swift, Bike..." />
+        </div>
+        <div class="field">
+          <label for="filter-category">Category</label>
+          <select id="filter-category">
+            <option value="ALL">All Categories</option>
+            <option value="SUV">SUV</option>
+            <option value="Hatchback">Hatchback</option>
+            <option value="Scooter">Scooter</option>
+            <option value="Cruiser Bike">Cruiser Bike</option>
+            <option value="Sports Bike">Sports Bike</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filter-fuelType">Fuel</label>
+          <select id="filter-fuelType">
+            <option value="ALL">All Fuels</option>
+            <option value="Petrol">Petrol</option>
+            <option value="Diesel">Diesel</option>
+            <option value="Electric">Electric</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filter-transmission">Transmission</label>
+          <select id="filter-transmission">
+            <option value="ALL">All Types</option>
+            <option value="Manual">Manual</option>
+            <option value="Automatic">Automatic</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filter-maxPrice">Max Price / Day</label>
+          <input id="filter-maxPrice" type="number" min="0" placeholder="e.g. 3000" />
+        </div>
+        <div class="field">
+          <label for="filter-sort">Sort By</label>
+          <select id="filter-sort">
+            <option value="">Default</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="name_asc">Name: A to Z</option>
+          </select>
+        </div>
+        <input id="filter-pickupDate" type="hidden" />
+        <input id="filter-returnDate" type="hidden" />
+      </form>
+
+      <div id="vehicles-grid" class="vehicle-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 RideNest Vehicle Rental Management System.</span>
+        <a href="admin-login.html">Admin Console</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/vehicles.js"></script>
+</body>
+</html>

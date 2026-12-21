@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Registration — RideNest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Ride<span>Nest</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-zone">
+        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="auth-wrap panel">
+      <h1 style="font-size:1.75rem;margin-bottom:6px;">Create Account</h1>
+      <p style="color:#64748b;font-size:0.9rem;margin-bottom:22px;">Register as a RideNest customer to reserve vehicles and track bookings.</p>
+      <div id="auth-alert" class="alert hidden"></div>
+      <form id="register-form" class="form-stack" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" type="text" required placeholder="Priya Sharma" />
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" type="email" required placeholder="priya@example.com" />
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input id="phone" type="tel" required placeholder="+91 98765 43210" />
+        </div>
+        <div class="field">
+          <label for="password">Password (min 8 characters)</label>
+          <input id="password" type="password" required minlength="8" />
+        </div>
+        <div class="field">
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" type="password" required minlength="8" />
+        </div>
+        <button type="submit" class="btn btn-primary">Register Account</button>
+      </form>
+      <p style="margin-top:16px;font-size:0.88rem;color:#475569;">Already registered? <a href="login.html" style="color:#ea580c;font-weight:600;">Sign in here</a>.</p>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

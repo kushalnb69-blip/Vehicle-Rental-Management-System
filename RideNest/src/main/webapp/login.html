@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Login — RideNest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Ride<span>Nest</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-zone">
+        <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="auth-wrap panel">
+      <h1 style="font-size:1.75rem;margin-bottom:6px;">Customer Sign In</h1>
+      <p style="color:#64748b;font-size:0.9rem;margin-bottom:22px;">Access your reservations, payment status, and profile settings.</p>
+      <div id="auth-alert" class="alert hidden"></div>
+      <form id="login-form" class="form-stack">
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" required />
+        </div>
+        <button type="submit" class="btn btn-navy">Sign In</button>
+      </form>
+      <p style="margin-top:16px;font-size:0.88rem;color:#475569;">New to RideNest? <a href="register.html" style="color:#ea580c;font-weight:600;">Create an account</a>.</p>
+      <p style="margin-top:8px;font-size:0.82rem;color:#64748b;">Administrator? <a href="admin-login.html" style="color:#0f172a;font-weight:600;">Sign in to Admin Console</a>.</p>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

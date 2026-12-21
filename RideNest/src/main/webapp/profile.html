@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Profile — RideNest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Ride<span>Nest</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+        <li><a href="my-bookings.html">My Bookings</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-zone">
+        <a href="profile.html" class="btn btn-outline btn-sm">Profile</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 style="margin-bottom:24px;">Account Profile</h1>
+      <div class="split-2">
+        <div class="panel">
+          <h2 style="font-size:1.25rem;margin-bottom:16px;">Personal Information</h2>
+          <div id="profile-alert" class="alert hidden"></div>
+          <form id="profile-form" class="form-stack">
+            <div class="field">
+              <label for="profile-name">Full Name</label>
+              <input id="profile-name" type="text" required />
+            </div>
+            <div class="field">
+              <label for="profile-email">Email Address (read-only)</label>
+              <input id="profile-email" type="email" readonly style="background:#f1f5f9;" />
+            </div>
+            <div class="field">
+              <label for="profile-phone">Phone Number</label>
+              <input id="profile-phone" type="tel" required />
+            </div>
+            <button type="submit" class="btn btn-navy">Save Profile</button>
+          </form>
+        </div>
+
+        <div class="panel">
+          <h2 style="font-size:1.25rem;margin-bottom:16px;">Update Password</h2>
+          <div id="password-alert" class="alert hidden"></div>
+          <form id="password-form" class="form-stack">
+            <div class="field">
+              <label for="currentPassword">Current Password</label>
+              <input id="currentPassword" type="password" required />
+            </div>
+            <div class="field">
+              <label for="newPassword">New Password</label>
+              <input id="newPassword" type="password" minlength="8" required />
+            </div>
+            <div class="field">
+              <label for="confirmPassword">Confirm New Password</label>
+              <input id="confirmPassword" type="password" minlength="8" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Update Password</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

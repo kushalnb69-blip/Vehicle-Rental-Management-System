@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="KTM Duke 200 Sports Bike">
+  <defs>
+    <linearGradient id="bgDuke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgDuke)"/>
+  <ellipse cx="400" cy="462" rx="265" ry="20" fill="#000000" opacity="0.35"/>
+  <!-- Wheels -->
+  <circle cx="225" cy="390" r="68" fill="#020617" stroke="#334155" stroke-width="4"/>
+  <circle cx="225" cy="390" r="44" fill="#f97316"/>
+  <circle cx="225" cy="390" r="30" fill="#0f172a"/>
+  <circle cx="575" cy="390" r="68" fill="#020617" stroke="#334155" stroke-width="4"/>
+  <circle cx="575" cy="390" r="44" fill="#f97316"/>
+  <circle cx="575" cy="390" r="30" fill="#0f172a"/>
+  <!-- Trellis frame -->
+  <path d="M295 360 L375 268 L495 278 L412 365 Z" fill="none" stroke="#f97316" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M312 336 L445 336" stroke="#f97316" stroke-width="7"/>
+  <!-- Engine block -->
+  <rect x="348" y="328" width="96" height="68" rx="12" fill="#475569"/>
+  <!-- Tank & aggressive shroud -->
+  <path d="M350 262 C390 218 462 214 510 250 L492 292 L368 294 Z" fill="#f97316"/>
+  <path d="M446 250 L535 288 L495 316 L432 288 Z" fill="#f8fafc"/>
+  <!-- Split tail seat -->
+  <path d="M180 258 L272 246 L358 268 L345 290 L248 282 Z" fill="#334155"/>
+  <!-- Front forks & LED headlight -->
+  <line x1="518" y1="226" x2="575" y2="390" stroke="#94a3b8" stroke-width="11" stroke-linecap="round"/>
+  <path d="M518 228 L572 240 L552 284 L506 270 Z" fill="#f8fafc"/>
+  <line x1="482" y1="205" x2="532" y2="210" stroke="#e2e8f0" stroke-width="8" stroke-linecap="round"/>
+  <!-- Swingarm -->
+  <line x1="225" y1="390" x2="365" y2="378" stroke="#64748b" stroke-width="12" stroke-linecap="round"/>
+  <text x="56" y="76" font-family="Outfit, sans-serif" font-size="22" font-weight="700" fill="#f8fafc" letter-spacing="0.04em">KTM DUKE 200</text>
+  <text x="56" y="104" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="500" fill="#cbd5e1">Manual · Petrol · 2 Seats · Naked Streetfighter</text>
+</svg>

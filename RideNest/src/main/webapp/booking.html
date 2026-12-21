@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Vehicle — RideNest</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Ride<span>Nest</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="booking.html" class="active">Book Now</a></li>
+        <li><a href="my-bookings.html">My Bookings</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-zone">
+        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h1>Book a Vehicle</h1>
+          <p>Instant estimate shown on the right. Final availability and total price are recalculated securely in Java on submission.</p>
+        </div>
+      </div>
+
+      <div id="booking-alert" class="alert hidden"></div>
+
+      <div class="split-2">
+        <form id="booking-form" class="panel form-stack">
+          <div class="field">
+            <label for="booking-vehicle">Select Vehicle</label>
+            <select id="booking-vehicle" required></select>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <div class="field">
+              <label for="booking-pickup">Pickup Date</label>
+              <input id="booking-pickup" type="date" required />
+            </div>
+            <div class="field">
+              <label for="booking-return">Return Date</label>
+              <input id="booking-return" type="date" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="booking-location">Pickup Location</label>
+            <input id="booking-location" type="text" required placeholder="Indiranagar Hub, Bengaluru" />
+          </div>
+          <div class="field">
+            <label for="booking-payment">Payment Method (Demo)</label>
+            <select id="booking-payment">
+              <option value="Pay on Pickup">Pay on Pickup</option>
+              <option value="Cash">Cash</option>
+              <option value="Demo Online Payment">Demo Online Payment</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Confirm Booking</button>
+        </form>
+
+        <aside class="panel">
+          <h2 style="font-size:1.25rem;margin-bottom:14px;">Estimated Rental Summary</h2>
+          <div class="summary-row"><span>Daily Rate</span><span id="summary-rate" class="mono">₹0 / day</span></div>
+          <div class="summary-row"><span>Rental Duration</span><span id="summary-days" class="mono">0 days</span></div>
+          <div class="summary-row total"><span>Estimated Total</span><span id="summary-total" class="mono">₹0</span></div>
+          <p style="margin-top:16px;font-size:0.82rem;color:#64748b;">Bookings are saved in MySQL inside a transaction that locks the vehicle row and checks for overlapping dates before confirmation.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

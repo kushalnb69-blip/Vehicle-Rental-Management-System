@@ -1,0 +1,6 @@
+{
+  "name": "RideNest",
+  "description": "RideNest – Vehicle Rental Management System built with HTML5, CSS3, Vanilla JavaScript, Core Java, Jakarta Servlets, JDBC, and MySQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

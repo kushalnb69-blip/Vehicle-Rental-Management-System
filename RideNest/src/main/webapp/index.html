@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RideNest — Find Your Perfect Ride</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Ride<span>Nest</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+        <li><a href="my-bookings.html">My Bookings</a></li>
+      </ul>
+      <div class="nav-actions" id="nav-auth-zone">
+        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/hero-suv.jpg" alt="Modern SUV on a coastal highway" class="hero-bg" />
+      <div class="hero-scrim"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">Cars, SUVs, Scooters &amp; Touring Bikes</div>
+          <h1>Find Your Perfect Ride</h1>
+          <p>Browse verified vehicles with live date-based availability, transparent daily rates, and instant booking backed by Java Servlets and MySQL.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="vehicles.html" class="btn btn-primary">Browse Vehicles</a>
+            <a href="register.html" class="btn btn-outline" style="background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.3);">Create Account</a>
+          </div>
+        </div>
+
+        <form id="hero-search-form" class="search-strip">
+          <div class="field">
+            <label for="hero-location">Pickup Location</label>
+            <input id="hero-location" type="text" placeholder="Bengaluru, Mysuru, Airport..." />
+          </div>
+          <div class="field">
+            <label for="hero-pickup">Start Date</label>
+            <input id="hero-pickup" type="date" />
+          </div>
+          <div class="field">
+            <label for="hero-return">Return Date</label>
+            <input id="hero-return" type="date" />
+          </div>
+          <button type="submit" class="btn btn-navy">Search Availability</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Featured Fleet</h2>
+            <p>Popular daily rentals inspected before every handover.</p>
+          </div>
+          <a href="vehicles.html" class="btn btn-outline btn-sm">View All Vehicles</a>
+        </div>
+        <div id="featured-vehicles" class="vehicle-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Popular Categories</h2>
+            <p>Choose the vehicle class that fits your commute or weekend route.</p>
+          </div>
+        </div>
+        <div class="grid-4">
+          <a href="vehicles.html?category=SUV" class="info-tile">
+            <div class="info-index">01</div>
+            <h3>SUVs &amp; 4x4s</h3>
+            <p>Creta, Nexon, and Thar for highway trips and family luggage.</p>
+          </a>
+          <a href="vehicles.html?category=Hatchback" class="info-tile">
+            <div class="info-index">02</div>
+            <h3>Hatchbacks</h3>
+            <p>Nimble, fuel-efficient cars designed for city traffic and parking.</p>
+          </a>
+          <a href="vehicles.html?category=Cruiser+Bike" class="info-tile">
+            <div class="info-index">03</div>
+            <h3>Cruiser &amp; Sports Bikes</h3>
+            <p>Royal Enfield Classic 350 and KTM Duke 200 for spirited rides.</p>
+          </a>
+          <a href="vehicles.html?category=Scooter" class="info-tile">
+            <div class="info-index">04</div>
+            <h3>City Scooters</h3>
+            <p>Honda Activa 6G for quick errands and affordable student commutes.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Why Choose RideNest</h2>
+            <p>Engineered for reliability, clear pricing, and zero double-bookings.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="info-tile">
+            <div class="info-index">01. Real-Time Overlap Checks</div>
+            <h3>No Double Bookings</h3>
+            <p>Our JDBC backend validates exact pickup and return dates inside a MySQL transaction before confirming reservations.</p>
+          </div>
+          <div class="info-tile">
+            <div class="info-index">02. Server-Verified Pricing</div>
+            <h3>Transparent Daily Rates</h3>
+            <p>Estimate your trip instantly on screen; final totals are always recalculated securely on the Java server.</p>
+          </div>
+          <div class="info-tile">
+            <div class="info-index">03. BCrypt Security</div>
+            <h3>Protected Accounts</h3>
+            <p>Passwords are stored exclusively as BCrypt hashes with HttpOnly session cookies and role-based access checks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Customer Reviews</h2>
+            <p>Feedback from students, commuters, and weekend travelers.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="info-tile">
+            <p style="margin-bottom:14px;">"Booked a Hyundai Creta for a 3-day Coorg drive. The date check worked instantly and pickup took under 10 minutes."</p>
+            <strong>Ananya Kulkarni</strong>
+            <div class="vehicle-meta">Software Engineer · Bengaluru</div>
+          </div>
+          <div class="info-tile">
+            <p style="margin-bottom:14px;">"Renting the Classic 350 for Sunday rides has been effortless. Clear per-day rates with zero hidden charges."</p>
+            <strong>Rohan Deshmukh</strong>
+            <div class="vehicle-meta">Final-Year CSE Student · Mysuru</div>
+          </div>
+          <div class="info-tile">
+            <p style="margin-bottom:14px;">"The Swift was spotless and economical for my family visit. Being able to track booking status online saved phone calls."</p>
+            <strong>Meera Nair</strong>
+            <div class="vehicle-meta">Architect · Mangaluru</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="color:#fff;">Ride<span>Nest</span></a>
+          <p style="margin-top:12px;font-size:0.88rem;max-width:340px;">College mini-project built with HTML5, CSS3, Vanilla JavaScript, Core Java 17, Jakarta Servlets 6.0, JDBC, and MySQL.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="vehicles.html">Browse Vehicles</a></li>
+            <li><a href="booking.html">Book a Ride</a></li>
+            <li><a href="my-bookings.html">My Bookings</a></li>
+            <li><a href="admin-login.html">Admin Login</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>support@ridenest.in</li>
+            <li>+91 80 4123 7890</li>
+            <li>Indiranagar, Bengaluru, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 RideNest Vehicle Rental Management System.</span>
+        <span>Apache Tomcat 10.1 · MySQL 8</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/vehicles.js"></script>
+</body>
+</html>

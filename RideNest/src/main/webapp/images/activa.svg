@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Honda Activa 6G Scooter">
+  <defs>
+    <linearGradient id="bgActiva" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="navyBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgActiva)"/>
+  <ellipse cx="400" cy="455" rx="250" ry="22" fill="#0f172a" opacity="0.14"/>
+  <!-- Rear wheel -->
+  <circle cx="245" cy="395" r="58" fill="#1e293b"/>
+  <circle cx="245" cy="395" r="34" fill="#cbd5e1"/>
+  <circle cx="245" cy="395" r="14" fill="#0f172a"/>
+  <!-- Front wheel -->
+  <circle cx="555" cy="395" r="58" fill="#1e293b"/>
+  <circle cx="555" cy="395" r="34" fill="#cbd5e1"/>
+  <circle cx="555" cy="395" r="14" fill="#0f172a"/>
+  <!-- Scooter deck and rear body -->
+  <path d="M185 350 C200 280 285 268 355 292 L410 380 L485 380 C495 340 508 265 522 210 L560 218 L540 315 C580 322 605 345 612 368 L528 386 L496 408 L305 408 Z" fill="url(#navyBody)"/>
+  <!-- Orange trim stripe -->
+  <path d="M210 336 C255 312 310 312 365 332 L352 346 C305 330 258 330 218 350 Z" fill="#f97316"/>
+  <!-- Seat -->
+  <path d="M235 280 C285 256 365 256 410 278 L402 300 C350 286 290 288 242 304 Z" fill="#334155"/>
+  <!-- Handlebar & headlamp -->
+  <path d="M510 214 L492 178 L545 174 L562 212 Z" fill="#0f172a"/>
+  <ellipse cx="566" cy="196" rx="14" ry="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M472 176 L500 178" stroke="#1e293b" stroke-width="10" stroke-linecap="round"/>
+  <!-- Exhaust -->
+  <rect x="176" y="378" width="110" height="22" rx="11" fill="#475569"/>
+  <text x="56" y="76" font-family="Outfit, sans-serif" font-size="22" font-weight="700" fill="#0f172a" letter-spacing="0.04em">HONDA ACTIVA 6G</text>
+  <text x="56" y="104" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="500" fill="#475569">Automatic · Petrol · 2 Seats · City Commuter</text>
+</svg>
